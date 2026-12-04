@@ -1,0 +1,9 @@
+<template>
+    <lightning-datatable key-field="Id" data={accounts} columns={columns}>  
+    </lightning-datatable>
+        <template for:each={accounts} for:item="acc">
+            <p key={acc.Id}>
+                {acc.Name}
+            </p>
+        </template>
+</template>
