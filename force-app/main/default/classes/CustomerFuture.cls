@@ -1,4 +1,4 @@
-public with sharing class CustomerFuture {
+global with sharing class CustomerFuture {
     @future(callout=true)
 public static void sendCustomer(Set<Id> customerIds){
 

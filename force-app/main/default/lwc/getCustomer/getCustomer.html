@@ -1,0 +1,14 @@
+<template>
+    <lightning-button
+        label="Get Customer"
+        onclick={handleClick}>
+    </lightning-button>
+
+    <template if:true={customers}>
+        <lightning-datatable
+            key-field="Id"
+            data={customers}
+            columns={columns}>
+        </lightning-datatable>
+    </template>
+</template>
