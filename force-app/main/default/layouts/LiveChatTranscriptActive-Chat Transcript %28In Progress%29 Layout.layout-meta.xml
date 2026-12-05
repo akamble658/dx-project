@@ -39,8 +39,7 @@
                     <unit>Percentage</unit>
                 </sidebarComponents>
                 <style>Stack</style>
-                <unit>Pixel</unit>
-                <width>340</width>
+                <unit>Pixel</unit>sf project deploy start --manifest manifest/package.xml
             </containers>
         </primaryTabComponents>
     </customConsoleComponents>

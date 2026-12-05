@@ -7,6 +7,8 @@ package.xml
 # LWC configuration files
 **/jsconfig.json
 **/.eslintrc.json
+**/LiveChatTranscriptActive-Chat Transcript*
+**/LiveChatTranscriptWaiting-Chat Transcript*
 
 # LWC Jest
 **/__tests__/**

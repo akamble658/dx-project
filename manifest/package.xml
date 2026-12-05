@@ -8,12 +8,27 @@
 
     <types>
         <members>*</members>
+        <name>CustomField</name>
+    </types>
+
+    <types>
+        <members>*</members>
         <name>Layout</name>
     </types>
 
     <types>
         <members>*</members>
         <name>RecordType</name>
+    </types>
+
+    <types>
+        <members>*</members>
+        <name>ApexClass</name>
+    </types>
+
+    <types>
+        <members>*</members>
+        <name>ApexTrigger</name>
     </types>
 
     <types>
@@ -28,17 +43,47 @@
 
     <types>
         <members>*</members>
+        <name>Profile</name>
+    </types>
+
+    <types>
+        <members>*</members>
+        <name>Group</name>
+    </types>
+
+    <types>
+        <members>Case</members>
+        <name>AssignmentRules</name>
+    </types>
+
+    <types>
+        <members>*</members>
+        <name>QueueRoutingConfig</name>
+    </types>
+
+    <types>
+        <members>*</members>
+        <name>CustomMetadata</name>
+    </types>
+
+    <types>
+        <members>*</members>
+        <name>EmailTemplate</name>
+    </types>
+
+    <types>
+        <members>*</members>
         <name>CustomTab</name>
     </types>
 
     <types>
         <members>*</members>
-        <name>ApexClass</name>
+        <name>Report</name>
     </types>
 
     <types>
         <members>*</members>
-        <name>ApexTrigger</name>
+        <name>Dashboard</name>
     </types>
 
     <version>64.0</version>
